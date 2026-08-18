@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/traia-io-testb-serper-api-mcp-server-badge.png)](https://mseep.ai/app/traia-io-testb-serper-api-mcp-server)
+
 # Testb Serper API MCP Server
 
 This is an MCP (Model Context Protocol) server that provides with authentication via Bearer tokens access to the Testb Serper API API. It enables AI agents and LLMs to interact with Testb Serper API through standardized tools.
